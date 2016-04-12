@@ -1,6 +1,6 @@
 ##Creating an Organism Database in Pathway Tools
 
-Or, if your organism isn't available in the biocyc database, and you don't have access to a genbank file of it, but you have access to the genome as a FASTA sequence, follow these steps:  
+If your organism isn't available in the biocyc database, and you don't have access to a genbank file of it, but you have access to the genome as a FASTA sequence, follow these steps:  
 1. You need to create a genbank file, and there's more than one method to do that, I will give two examples. Either go to www.basys.com and submit your FASTA file for annotation and use the .gbk file from the results, or use PROKKA to annotate your sequence. BASys and PROKKA deserve their own tutorials but you're going to have to look that up on your own.  
 2. Now that you have a genbank file you can open Pathway Tools and click on _Tools_ in the menu bar, and then click on _PathoLogic_, or you can alternatively press _ctrl + T_ to open up _PathoLogic_.  
 3. This opens up a window with three choices in the menu bar. Click on _Database_ and _Create New_ to create a new PGDB.  
