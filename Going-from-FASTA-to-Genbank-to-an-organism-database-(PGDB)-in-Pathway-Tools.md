@@ -12,7 +12,7 @@ Or, if your organism isn't available in the biocyc database, and you don't have 
 5. A new popup window opens up asking you if you want to _Enter The Replicon Editor_ and that's what you want to do.  
 6. In the _Replicon Editor_ is where you need to open up your genbank file that you either created with BASys/PROKKA/other tool or downloaded manually. Fill in all of the pertinent information.  
 If you happen to have several contigs, you can click the _Add Contig_ button and add them there. Finish by clicking _OK_.  
-7. This takes you back to the first _PathoLogic_ window where you can either click _Build_ and then _Trial Parse_ to see that it parses correctly, followed by clicking _Build_ and _Automated Build_, or you can click _Database_ and go straight to _Automated Build_ to create your new PGDB.  
+7. This takes you back to the first _PathoLogic_ window where you can either click _Build_ and then _Trial Parse_ to see that it parses correctly, followed by clicking _Build_ and _Automated Build_, or you can skip that and click _Database_ and go straight to _Automated Build_ to create your new PGDB.  
 8. This opens up a set of dialogue popups and your PGDB gets created. This can be time consuming and resource demanding. Make sure that your computer has at least 8 Gb of RAM for a normal bacterial genome of around 5 mbp, and at least twice that for genomes of 15 mbp and larger. This will ensure minimal usage of SWAP memory which is slow and can make the computer unresponsive.  
 9. Once the PGDB has been successfully built, click _Database_ and _Save DB_ to save your new PGDB. You can now close the _PathoLogic_ window and your new PGDB database will be in the list of PGDBs in Pathway Tools.  
 10. Done!
