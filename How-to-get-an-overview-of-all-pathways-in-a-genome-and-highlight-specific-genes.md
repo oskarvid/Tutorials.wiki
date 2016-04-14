@@ -1,0 +1,9 @@
+##How to get an overview of all pathways in a genome and highlight specific genes
+
+One of the great functions in Pathway Tools is that you can view all predicted pathways in an organism. This allows you to easily find all genes, enzymes, substrates, etc, that are involved in a pathway.  
+To open up a pathway overview, click on your desired organism in the main list of all organism databases. Click on _Overviews_ in the toolbar menu and then click on _Show Cellular Overview_, alternatively you can press _ctrl + O_.
+
+Now that you have the pathway overview open, you can click on any circle, line, square or box containing a set of related pathways to get more information. You can also hover over an item to get a quick overview of whatever you are hovering above. If you want a quick explanation of what the different symbols mean, you can click _Overviews_ and click _Show Legend_ to open up a pop up window with an explanation of what the symbols mean.  
+Now that you have the overview open and you've clicked on i.e a gene and want to go back to the overview again, click the _Back_ button that's at the top of the window.
+
+If you have a text file with a list of genes that you want to highlight, you can click on _Overviews_ and go to the sub menu _Highlight_ and choose _Gene_ and then click _Gene List From File_ in the new sub menu. This will open up a dialogue window where you are asked to open your gene list. Once you've done that and clicked _OK_ your pathway overview will get red lines on the pathways where genes in your list are present. You can also manually search for genes, pathways, reactions or compounds, and you can also make a species comparison in the _Highlight_ sub menu. 
