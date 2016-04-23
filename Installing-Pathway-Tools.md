@@ -1,0 +1,3 @@
+###Installing Pathway Tools
+
+It's easiest if you simply follow the [official instructions](http://bioinformatics.ai.sri.com/ptools/installation-guide/released/unix.html#Linux%20install), but there is one thing that Linux users need to be aware of. If you are using Ubuntu 15.10 or later you need to manually download a libxp6 deb-package from Ubuntu's web page. It has been removed from later distributions for some reason, [this](http://security.ubuntu.com/ubuntu/pool/main/libx/libxp/libxp6_1.0.1-2ubuntu0.12.04.2_amd64.deb) is a direct link to the Vivid Vervet version and I think it's as good as any. Either double click it or run "sudo dpkg -i /path/to/libxp6.deb" in a terminal to install it. It works fine on a fresh installation of Ubuntu 16.04 for me.
